@@ -1,21 +1,22 @@
 # OpenStudy
 
-A small, free study dashboard for students. Turkish interface; no accounts or dependencies.
+A free, lightweight study dashboard for students. Available in Turkish, Dutch and English.
 
 ## Features
-- A task list with completion and deletion.
-- A 25-minute focus timer with pause and reset.
-- User-created flashcards with reveal, next and delete controls.
-- Local browser storage and JSON export.
+- Task list with completion and deletion.
+- 25-minute focus timer with pause and reset.
+- Flashcards with reveal, next and delete controls.
+- Local browser storage, JSON export and validated backup import.
+- Responsive layout and language selection.
 
 ## Run locally
 Open `index.html` in a modern browser. No installation or API key is required.
 
-## Privacy and limitations
-Data is stored in your browser and is not sent to a server. Storage availability for local files varies between browsers. Export is supported; importing backups is not yet implemented. This is an initial prototype, not an established or widely used project.
+## Privacy
+Study data stays in your browser. Backup import replaces existing tasks and cards after confirmation. Browser storage availability may vary. No analytics or external dependencies are included.
 
-## Contributing
-Ideas, bug reports and accessibility improvements are welcome. Test changes by opening the page, adding and completing a task, creating and reviewing flashcards, and starting, pausing and resetting the timer. Do not include private information in issues or example data.
+## Testing and contributions
+This is an early prototype. Browser testing and feedback are welcome. Test adding, completing and deleting tasks, switching languages, reviewing cards, pausing and resetting the timer, exporting and restoring a backup, and reloading the page. Report reproducible bugs without including private information.
 
 ## License
 MIT. See LICENSE.
